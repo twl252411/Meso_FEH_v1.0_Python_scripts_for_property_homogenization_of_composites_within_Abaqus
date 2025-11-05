@@ -4,5 +4,7 @@ The repository presents an open-source Python framework for the FE homogenizatio
 
 If the codes are helpful, plese cite the papers:
 [1].
+
 [2].
+
 [3].
